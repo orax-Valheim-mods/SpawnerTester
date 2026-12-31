@@ -1,0 +1,9 @@
+{
+  "name": "SpawnerTester",
+  "description": "Diagnostic tool for Greydwarf nests: finds spawn points where a Greydwarf takes no fire damage, tests the area with invulnerable Greydwarf witnesses and can block the nest spawns.",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/orax-Valheim-mods",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333"
+  ]
+}
